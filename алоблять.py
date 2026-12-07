@@ -82,6 +82,3 @@ lib.add_book(b3)
 
 lib.borrow_book("978-5-17-090643-7", reader1)
 print([b.title for b in lib.show_available_books()])
-
-lib.return_book("978-5-17-090643-7", reader1)
-print(reader1.history)
