@@ -4,7 +4,7 @@
 
 **Легковесная In-Memory система управления базами данных с интерфейсом GUI Terminal**
 
-![Python](https://shields.io)
+![Python](icon/python.webp)
 ![Dependencies](https://shields.io)
 ![Storage](https://shields.io)
 ![Security](https://shields.io)
