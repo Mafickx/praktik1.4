@@ -4,15 +4,18 @@
 
 **Легковесная In-Memory система управления базами данных с интерфейсом GUI Terminal**
 
-![Python](icon/python.webp)
-![Dependencies](https://shields.io)
-![Storage](https://shields.io)
-![Security](https://shields.io)
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Dependencies-None-brightgreen?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Dependencies">
+  <img src="https://img.shields.io/badge/Storage-In--Memory-orange?style=for-the-badge&logo=databricks&logoColor=white" alt="Storage">
+  <img src="https://img.shields.io/badge/Security-Isolated-red?style=for-the-badge&logo=shield&logoColor=white" alt="Security">
+</p>
 
 *Учебная практика: Командная разработка приложения (Специальность 09.02.07)*  
 *ОГБПОУ «Томский техникум информационных технологий»*
 
 </div>
+
 
 ---
 
